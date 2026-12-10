@@ -24,7 +24,7 @@ import {
   NativeSelectOption,
 } from "@/components/ui/native-select";
 import type { IBook } from "@/lib/types/IBook";
-import { getTokenFromClient } from "@/lib/getTokenFromClient";
+import { getTokenFromClient } from "@/lib/helpers/getTokenFromClient";
 import { uploadImage } from "@/lib/upload-image";
 
 const inputClass =

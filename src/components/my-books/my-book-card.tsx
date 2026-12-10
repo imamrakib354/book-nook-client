@@ -3,8 +3,8 @@ import Link from "next/link";
 import { BookOpen } from "lucide-react";
 
 import type { IBook } from "@/lib/types/IBook";
-import EditBook from "@/components/My-Page/editBook";
-import DeleteBook from "@/components/My-Page/deleteBook";
+import EditBook from "./edit-book";
+import DeleteBook from "./delete-book";
 
 const MyBookCard = ({ book }: { book: IBook }) => (
   <div className="grid grid-cols-2 gap-4 py-5 text-sm text-foreground md:grid-cols-[minmax(0,2fr)_minmax(0,0.8fr)_minmax(0,0.5fr)_9rem] md:items-center">

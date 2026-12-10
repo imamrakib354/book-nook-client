@@ -1,12 +1,12 @@
 import Image from "next/image";
 import Link from "next/link";
-import bookNookLogo from "../../public/images/BookNook-Logo.png";
-import ModeToggle from "@/components/mode-toggle";
-import NavLinks from "@/components/nav-links";
+import bookNookLogo from "../../../public/images/BookNook-Logo.png";
+import ModeToggle from "@/components/theme/mode-toggle";
+import NavLinks from "./nav-links";
 import { UserRound } from "lucide-react";
 
-import { getCurrentUser } from "@/lib/get-current-user";
-import ProfileDropdown from "@/components/profilePage/profile-dropdown";
+import { getCurrentUser } from "@/lib/helpers/get-current-user";
+import ProfileDropdown from "@/components/profile/profile-dropdown";
 
 const publicNavigation = [
   { label: "Home", href: "/" },

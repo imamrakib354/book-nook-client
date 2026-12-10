@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { Inter, DM_Serif_Display } from "next/font/google";
-import Navbar from "@/components/navbar";
-import Footer from "@/components/footer";
-import { ThemeProvider } from "@/components/theme-provider";
+import Navbar from "@/components/layout/navbar";
+import Footer from "@/components/layout/footer";
+import { ThemeProvider } from "@/components/theme/theme-provider";
 import { ToastContainer } from "react-toastify";
 import "./globals.css";
 

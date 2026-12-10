@@ -4,7 +4,7 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { toast } from "react-toastify";
 import { Spinner } from "@/components/ui/spinner";
-import { getTokenFromClient } from "@/lib/getTokenFromClient";
+import { getTokenFromClient } from "@/lib/helpers/getTokenFromClient";
 import {
   AlertDialog,
   AlertDialogAction,

@@ -13,7 +13,7 @@ import {
 } from "@/components/ui/dropdown-menu";
 
 import { authClient } from "@/lib/auth-client";
-import { ProfileAvatar } from "@/components/profilePage/profile-menu";
+import { ProfileAvatar } from "./profile-menu";
 
 export default function ProfileDropdown({
   name,

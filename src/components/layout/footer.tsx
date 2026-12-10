@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import bookNookLogo from "../../public/images/BookNook-Logo.png";
+import bookNookLogo from "../../../public/images/BookNook-Logo.png";
 import { Camera } from "lucide-react";
 
 const footerLinkClass = "transition-colors hover:text-primary focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary";

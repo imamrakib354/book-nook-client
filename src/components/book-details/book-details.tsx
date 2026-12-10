@@ -2,8 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 
 import type { IBook } from "@/lib/types/IBook";
-import { getTokenFromServer } from "@/lib/getTokenFromServer";
-import BorrowBook from "@/components/My-Borrows-Page/borrowBook";
+import { getTokenFromServer } from "@/lib/helpers/getTokenFromServer";
+import BorrowBook from "./borrow-book";
 
 
 const BookDetailsPage = async ({ book, user }: { book: IBook; user: { name: string; email: string } }) => {

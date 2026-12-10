@@ -1,12 +1,18 @@
+import type { Metadata } from "next";
 import { Suspense } from "react";
-import { PageSkeleton } from "@/components/loading-skeletons";
+import { PageSkeleton } from "@/components/feedback/loading-skeletons";
 
-import { ProfileAvatar } from "@/components/profilePage/profile-menu";
-import ProfileDialogBox from "@/components/profilePage/profileDialogBox";
-import { getCurrentUser } from "@/lib/get-current-user";
-import { getTokenFromServer } from "@/lib/getTokenFromServer";
+import { ProfileAvatar } from "@/components/profile/profile-menu";
+import ProfileDialogBox from "@/components/profile/profile-dialog";
+import { getCurrentUser } from "@/lib/helpers/get-current-user";
+import { getTokenFromServer } from "@/lib/helpers/getTokenFromServer";
 import type { IBook } from "@/lib/types/IBook";
 import type { IBorrow } from "@/lib/types/IBorrow";
+
+export const metadata: Metadata = {
+  title: "BookNook | Profile",
+  description: "View your BookNook profile, update your account details, and see your reading activity.",
+};
 
 
 async function AuthenticatedProfile() {

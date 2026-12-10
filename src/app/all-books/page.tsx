@@ -1,8 +1,14 @@
+import type { Metadata } from "next";
 import { Suspense } from "react";
 
-import AllBooks from "@/components/allBooks";
-import { BooksGridSkeleton } from "@/components/loading-skeletons";
+import AllBooks from "@/components/all-books/all-books";
+import { BooksGridSkeleton } from "@/components/feedback/loading-skeletons";
 import type { IBook } from "@/lib/types/IBook";
+
+export const metadata: Metadata = {
+  title: "BookNook | All Books",
+  description: "Browse all books on BookNook and find your next read to borrow from the community.",
+};
 
 const Books = async () => {
   let books: IBook[];

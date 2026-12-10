@@ -1,12 +1,18 @@
+import type { Metadata } from "next";
 import { Suspense } from "react";
 import Link from "next/link";
 import { BookOpen, Plus } from "lucide-react";
 
-import MyBooks from "@/components/My-Page/myBooks";
-import { MyBooksSkeleton } from "@/components/loading-skeletons";
+import MyBooks from "@/components/my-books/my-books";
+import { MyBooksSkeleton } from "@/components/feedback/loading-skeletons";
 import type { IBook } from "@/lib/types/IBook";
-import { getCurrentUser } from "@/lib/get-current-user";
-import { getTokenFromServer } from "@/lib/getTokenFromServer";
+import { getCurrentUser } from "@/lib/helpers/get-current-user";
+import { getTokenFromServer } from "@/lib/helpers/getTokenFromServer";
+
+export const metadata: Metadata = {
+  title: "BookNook | My Books",
+  description: "Manage the books you have shared with the BookNook community.",
+};
 
 
 const EmptyBooks = () => (

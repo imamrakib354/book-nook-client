@@ -1,11 +1,17 @@
+import type { Metadata } from "next";
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
 
-import BookDetailsPage from "@/components/bookDetailsPage";
-import { PageSkeleton } from "@/components/loading-skeletons";
+import BookDetailsPage from "@/components/book-details/book-details";
+import { PageSkeleton } from "@/components/feedback/loading-skeletons";
 import type { IBook } from "@/lib/types/IBook";
-import { getCurrentUser } from "@/lib/get-current-user";
-import { getTokenFromServer } from "@/lib/getTokenFromServer";
+import { getCurrentUser } from "@/lib/helpers/get-current-user";
+import { getTokenFromServer } from "@/lib/helpers/getTokenFromServer";
+
+export const metadata: Metadata = {
+  title: "BookNook | Book Details",
+  description: "View book details, check availability, and request to borrow a book on BookNook.",
+};
 
 type BookPageProps = { params: Promise<{ id: string }> };
 

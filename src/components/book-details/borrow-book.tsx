@@ -10,7 +10,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import type { IBook } from "@/lib/types/IBook";
 import type { IBorrow } from "@/lib/types/IBorrow";
-import { getTokenFromClient } from "@/lib/getTokenFromClient";
+import { getTokenFromClient } from "@/lib/helpers/getTokenFromClient";
 
 const BorrowBook = ({ book, user }: { book: IBook; user: { name: string; email: string } }) => {
   const router = useRouter();

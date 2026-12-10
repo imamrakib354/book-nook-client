@@ -8,8 +8,27 @@ const client = new MongoClient(process.env.MONGODB_URI as string);
 
 const db = client.db("BookNookDB");
 
+// BETTER_AUTH_URL is the primary/fallback URL and the fixed JWT issuer and audience.
+const authOrigin = new URL(process.env.BETTER_AUTH_URL!).origin;
+const approvedUrls = [authOrigin, ...(process.env.BETTER_AUTH_TRUSTED_ORIGINS?.split(",") ?? [])]
+    .map((value) => value.trim())
+    .filter(Boolean)
+    .map((value) => {
+        const url = new URL(value);
+        if (!["http:", "https:"].includes(url.protocol) || url.hostname.includes("*")) {
+            throw new Error(`Invalid auth origin: ${value}. Use an exact http(s) origin.`);
+        }
+        return url;
+    });
+
 export const auth = betterAuth({
-    baseURL: process.env.BETTER_AUTH_URL,
+    baseURL: {
+        allowedHosts: approvedUrls.map((url) => url.host),
+        fallback: authOrigin,
+    },
+    trustedOrigins: approvedUrls.map((url) => url.origin),
+    // With a dynamic baseURL this would otherwise depend on NODE_ENV, renaming session cookies.
+    advanced: { useSecureCookies: authOrigin.startsWith("https://") },
 
     emailAndPassword: {
         enabled: true,
@@ -33,7 +52,7 @@ export const auth = betterAuth({
         transaction: false,
     }),
     plugins: [
-        jwt(),
+        jwt({ jwt: { issuer: authOrigin, audience: authOrigin } }),
     ],
     session: {
         cookieCache: {

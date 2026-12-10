@@ -9,7 +9,7 @@ import { BookOpen } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Spinner } from "@/components/ui/spinner";
 import type { IBorrow } from "@/lib/types/IBorrow";
-import { getTokenFromClient } from "@/lib/getTokenFromClient";
+import { getTokenFromClient } from "@/lib/helpers/getTokenFromClient";
 
 const formatDate = (value: string) => new Date(value).toLocaleDateString("en-US", {
   month: "short", day: "numeric", year: "numeric", timeZone: "UTC",

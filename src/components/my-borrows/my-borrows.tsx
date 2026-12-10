@@ -6,7 +6,7 @@ import { Plus } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { NativeSelect, NativeSelectOption } from "@/components/ui/native-select";
-import BorrowedBookCard from "./borrowedBookCard";
+import BorrowedBookCard from "./borrowed-book-card";
 import type { IBorrow } from "@/lib/types/IBorrow";
 
 const MyBorrows = ({ borrows, now }: { borrows: IBorrow[]; now: number }) => {

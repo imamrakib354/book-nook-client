@@ -1,5 +1,5 @@
 import { headers } from "next/headers";
-import { auth } from "./auth";
+import { auth } from "@/lib/auth";
 
 export const getTokenFromServer = async () => {
   const jwtToken = await auth.api.getToken({

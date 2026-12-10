@@ -1,10 +1,16 @@
+import type { Metadata } from "next";
 import { Suspense } from "react";
-import { PageSkeleton } from "@/components/loading-skeletons";
+import { PageSkeleton } from "@/components/feedback/loading-skeletons";
 
-import { getCurrentUser } from "@/lib/get-current-user";
-import { getTokenFromServer } from "@/lib/getTokenFromServer";
-import MyBorrows from "@/components/My-Borrows-Page/myBorrows";
+import { getCurrentUser } from "@/lib/helpers/get-current-user";
+import { getTokenFromServer } from "@/lib/helpers/getTokenFromServer";
+import MyBorrows from "@/components/my-borrows/my-borrows";
 import type { IBorrow } from "@/lib/types/IBorrow";
+
+export const metadata: Metadata = {
+  title: "BookNook | My Borrows",
+  description: "Track your borrowed books and manage your borrowing activity on BookNook.",
+};
 
 async function AuthenticatedBorrows() {
   const user = await getCurrentUser();
