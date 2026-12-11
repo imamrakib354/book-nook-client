@@ -8,7 +8,7 @@ BookNook is a full-stack community library platform where readers can **discover
 Built with **Next.js, TypeScript, Express.js, MongoDB, and Better Auth**, BookNook features a cozy, book-inspired interface with dark/light themes and responsive layouts.
 
 <p align="center">
-  <a href="https://book-nook-client-ten.vercel.app/">🌐 <strong>Live Demo</strong></a> &nbsp;•&nbsp;
+  <a href="https://booknookimam.vercel.app/">🌐 <strong>Live Demo</strong></a> &nbsp;•&nbsp;
   <a href="https://github.com/imamrakib354/book-nook-client">💻 <strong>Frontend Repository</strong></a> &nbsp;•&nbsp;
   <a href="https://github.com/imamrakib354/book-nook-server">⚙️ <strong>Backend Repository</strong></a>
 </p>
